@@ -1,4 +1,4 @@
-#من هو Wild Mushroom 🍄 
+#من هو Wild Mushroom 🍄# 
 
 من قلب سوهاج، يبدأ Wild Mushroom حكاية مختلفة تجمع بين الطعم البيتي الأصيل، والقيمة الغذائية العالية، والاهتمام الحقيقي بصحة الأسرة وسهولة يومها.  
 ​نحن مشروع متخصص في إنتاج وتوزيع المشروم المحاري الطازج بطرق طبيعية 100% وخالية تماماً من الكيماويات والهرمونات، مع الاعتماد على زراعة مستدامة تستثمر المخلفات الزراعية بذكاء ومسؤولية بيئية. ولا نكتفي بتقديم المشروم الطازج فحسب، بل نحوله إلى منتجات مطبوخة جاهزة بطعم بيتي قريب وسريع التحضير مثل الشاورما، والبرجر، والبانيه، واللانشون، لتناسب انشغال اليوم، وأوقات الصيام، وأنظمة الأكل الصحي، وكل بيت يبحث عن بديل نباتي غني بالبروتين والألياف بسعر عادل ومناسب.  
@@ -6,14 +6,14 @@
 ​EAT HEALTHY, GO WILD — أكل صحي، طبيعي، ومناسب ليومك
 
 
-#Name
+#Name#
 Wild Mushroom 
 
 
-#Idea
+#Idea#
 إنتاج وتوزيع المشروم المحاري الطازج 100% طبيعي (دون كيماويات أو هرمونات) عبر زراعة مستدامة تعتمد على المخلفات الزراعية، وتقديم منتجات مطبوخة جاهزة بنكهة بيتية (شاورما، برجر، بانية، لانشون) بأسعار مناسبة للأسر، ومواسم الصيام، والدايت، والمطاعم والمنافذ المحلية.
 
-#Team Members 
+#Team Members #
 • Dyaa Sobhey Hosney Ghorab
 • Khaled Elwalid Ismail Sharafelden
 • Maha Ahmed Fathy ELSayed
@@ -22,7 +22,7 @@ Wild Mushroom
 • Mohamed Mostafa El Sayed El Demery
 
 
-#Roles and Responsibilities 
+#Roles and Responsibilities #
 Diaa (Member 1):
 • Project overview, vision and mission (completed)
 • Content Distribution and Promotion: posting, scheduling, launching and managing paid campaigns
@@ -68,7 +68,7 @@ Mina (Member 6, Operations & Quality Assurance):
 • Site visitor profiling
 
 
-#Work plan
+#Work plan#
 
 ​الأسابيع 1–2: تحليل السوق والمنافسين في سوهاج، استكمال البحث الميداني (40 استبياناً و12 مقابلة)، وتحديد الشرائح والرسائل الأساسية.
 
@@ -79,7 +79,7 @@ Mina (Member 6, Operations & Quality Assurance):
 ​الأسابيع 9–12: تحسين المحتوى والاستهداف حسب الطلبات، إعادة التواصل مع العملاء بعروض مناسبة، وقياس الرضا وإعداد تقرير النتائج وخطة الشهر التالي.
 
 
-#Kpis
+#Kpis#
 المبيعات المنزلية وإعادة الشراء: 50 طلباً منزلياً شهرياً، ومعدل إعادة شراء لا يقل عن 20% بنهاية الشهر الثالث.
 
 ​الشراكات التجارية (B2B): التواصل مع 20 جهة والوصول إلى 3 عملاء دافعين خلال 60 يوماً.
@@ -88,9 +88,9 @@ Mina (Member 6, Operations & Quality Assurance):
 
 ​المحتوى والاستجابة: الالتزام بـ 3 فيديوهات ومنشورين أسبوعياً، والرد الأول على الرسائل خلال 15 دقيقة في ساعات العمل المستهدفة.  
 
-#instuctor
+#instuctor#
 Eng.noor farrage
 
-#ملف المشروع Drive ✍️
+#ملف المشروع Drive ✍️#
 
 https://drive.google.com/file/d/18BQL0IxdS95MgIpB8Upu1ZLeDbhO-jj9/view?usp=drivesdk
