@@ -88,6 +88,9 @@ Mina (Member 6, Operations & Quality Assurance):
 
 ​المحتوى والاستجابة: الالتزام بـ 3 فيديوهات ومنشورين أسبوعياً، والرد الأول على الرسائل خلال 15 دقيقة في ساعات العمل المستهدفة.  
 
+#instuctor
+Eng.noor farrage
+
 #ملف المشروع Drive ✍️
 
 https://drive.google.com/file/d/18BQL0IxdS95MgIpB8Upu1ZLeDbhO-jj9/view?usp=drivesdk
